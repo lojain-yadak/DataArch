@@ -1,0 +1,11 @@
+report/Movie_Rental_DW_Report.pdf
+report/Movie_Rental_DW_Report.docx
+dimensional_model_diagram.png
+schema_design.sql
+etl_design_pseudocode.py
+run_real_sakila.py
+requirements.txt
+README.md
+output_dw_real/*.csv
+charts/*.png
+charts/generate_charts.py

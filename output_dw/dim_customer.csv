@@ -1,0 +1,4 @@
+customer_key,customer_id,full_name,email,active_status,address,city,country
+1,1,Ahmad Ali,ahmad@mail.com,Active,A St,Nablus,Palestine
+2,2,Sara Omar,sara@mail.com,Active,B St,Nablus,Palestine
+3,3,Lina Naser,lina@mail.com,Inactive,C St,Ramallah,Palestine

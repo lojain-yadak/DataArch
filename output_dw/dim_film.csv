@@ -1,0 +1,4 @@
+film_key,film_id,title,description,release_year,rental_duration,rental_rate,replacement_cost,rating,language_name
+1,1,River Story,Drama movie,2020,3,2.99,15.99,PG,English
+2,2,City Lights,Family movie,2021,5,4.99,20.99,G,English
+3,3,Fast Road,Action movie,2022,2,3.99,18.99,PG-13,English
